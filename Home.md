@@ -1,0 +1,84 @@
+# **Software Systems Development RESOURCES**
+
+> ### Extra, useful, resources and download links are found here!
+
+<p align="center">
+  <a href="https://github.com/SaltyJoss"><img src="assets/icons/icons8-github-40.svg" width="75" height="75" /></a>
+  <a href="https://www.linkedin.com/in/joss-salton-153a5b157"><img src="assets/icons/icons8-linkedin.svg" width="75" height="75" /></a>
+</p>
+
+
+### Java JDK / SE 23: <img src="assets/icons/icons8-java.svg" alt="Java Logo" align="right" width="55" height="55" />
+- [**Home Page**](https://docs.oracle.com/en/java/javase/23/)
+- [**Documentation**](https://docs.oracle.com/en/java/javase/23/docs/api/preview-list.html)
+- [**Download**](https://www.oracle.com/uk/java/technologies/downloads/)
+
+## *Personal* IDE Recommendations
+
+> #### *Useful Note*
+>
+> Eclipse is the recommended IDE for this specific class, as it is used within the practical Examination
+
+### Eclipse: <img src="assets/icons/icons8-java-eclipse-40.svg" alt="Eclipse Logo" align="right" width="50" height="50" />
+- [Home-Page](https://eclipseide.org/)
+- [Documentation](https://help.eclipse.org/2024-09/index.jsp)
+- **Downloads**
+  - ↳ [*All Languages*](https://www.eclipse.org/downloads/packages/installer)
+  - ↳ [*Java*](https://www.eclipse.org/downloads/packages/release/2024-09/r/eclipse-ide-java-developers)
+
+### IntelliJ: <img src="assets/icons/icons8-intellij-idea.svg" alt="IntelliJ IDEA Logo" align="right" width="50" height="50" />
+- [Home-Page](https://www.jetbrains.com/idea/)
+- [Documentation](https://www.jetbrains.com/idea/resources/)
+- **Downloads**
+  - ↳ [*All Languages*](https://www.jetbrains.com/idea/download/other.html)
+  - ↳ [*Java*](https://www.jetbrains.com/idea/download/?section=linux)
+
+### NetBeans: <img src="assets/icons/icons8-apache-netbeans.svg" alt="NetBeans Logo" align="right" width="50" height="50" />
+- [Home-Page](https://netbeans.apache.org/front/main/index.html)
+- [Documentation](https://bits.netbeans.org/dev/javadoc/)
+- [Download](https://netbeans.apache.org/front/main/download)
+
+### Module Summary
+
+>Within this module, we are aiming to extend on my University's Level 4 'Object Orientated Programming' module, by focusing on more functional and advanced programming techniques surrounding software systems, using JAVA. We look into many different Java / OOP *(Most concepts and algorithms are compatible with other OOP languages, there's just a syntax shift)* practices, and concepts that are utilized on all scales. We mainly code small, very basic ideas, knowing that it's largely transferable with much larger code-sets. Additionally, the weekly lab work, and given resources, allow for development in [**Computational-Thinking**](https://www.markdownguide.org/extended-syntax/#heading-ids), understanding and relating [**Syntax**](https://en.wikipedia.org/wiki/Comparison_of_programming_languages_(syntax)) against other languages, and general ability to [**Problem Solve**](https://en.wikipedia.org/wiki/Problem_solving). 
+
+<details>
+
+<summary>Assessment Details</summary>
+
+The Exams are split into two separate assessments, both worth 50% of the final grade:
+  1. **Assessment:** *(1 hour 30 mins)* Timed UML-Based Practical Exercise
+  2. **Assessment:** *(1 hour)* Timed Lab-Based exam
+  
+</details>
+  
+<details open>
+  
+<summary>README.md Summary</summary>
+  
+- Links to useful resources
+- Java resources and downloads
+- IDE downloads and resources
+- Basic summary of module
+- List of directories, with basic description
+- Explanation & breakdowns covered within respective directories
+- Links to each source directory paths linked under the respective directories
+  
+</details>
+  
+### **Community-Driven resources**
+> 
+> [Stack Overflow](https://stackoverflow.com/) ➜ Double check comments / answers, most people on here get mad at others for asking valid, normal questions
+> 
+> [GitHub Repos](https://github.com/trending/java) ➜ Use if you understand syntax but can't find the correct code  
+> 
+> [W3Schools](https://www.w3schools.com/java/) ➜ Great and intuitive
+> 
+> [GeeksforGeeks](https://www.geeksforgeeks.org/java/w) ➜ W3Schools but different, some better insight for certain languages
+> 
+> [Reddit](https://www.reddit.com/r/java/) ➜ Try to avoid reddit, double check answers, look at dates if you use any ideas
+
+
+> ### Disclaimer
+> 
+> All internal/external resources linked in this repository, such as PDFs or other materials, are the property of [Leeds Beckett University](https://www.leedsbeckett.ac.uk/). The code and scripts within this repository are my original work unless otherwise stated.
