@@ -8,7 +8,7 @@
 </p>
 
 
-### Java JDK / SE 23: <img src="assets/icons/icons8-java.svg" alt="Java Logo" align="right" width="55" height="55" />
+### Java JDK / SE 23: <img src="https://github.com/SaltyJoss/2nd-Year-Software-Systems-code/tree/Main/assets/icons/icons8-java.svg" alt="Java Logo" align="right" width="55" height="55" />
 - [**Home Page**](https://docs.oracle.com/en/java/javase/23/)
 - [**Documentation**](https://docs.oracle.com/en/java/javase/23/docs/api/preview-list.html)
 - [**Download**](https://www.oracle.com/uk/java/technologies/downloads/)
